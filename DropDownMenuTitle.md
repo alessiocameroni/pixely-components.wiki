@@ -5,6 +5,6 @@ This is a component to compensate the absence of a title in the DropDown Menu co
 # Parameters
 ```Kotlin
 fun PixelyDropdownMenuTitle(
-    text: String    //Text of the title
+    text: String
 )
 ```
