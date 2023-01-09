@@ -6,6 +6,7 @@ This component layout has been tweaked so that it fits Material You overall styl
 
 ## Implementation
 ```Kotlin
+@Composable
 fun PixelyListItem(
     modifier: Modifier,
     stringHeadlineText: String,
