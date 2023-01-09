@@ -20,5 +20,5 @@ fun PixelyListItem(
 This component is flexible, allowing different types of layout depending on it's purpose in your app. Depending on the parameters filled, the component will adjust the layout accordingly.
 
 ### Make it clickable
-To make the component clickable, just add in the Modifier parameter `Modifier.clickable{}'.
+To make the component clickable, just add in the Modifier parameter `Modifier.clickable{}`.
 This component has been created with the modifier `clickable{}` in mind. This allows the component to be clicked in order to navigate on a new screen, call a popup, enable a switch and more.
