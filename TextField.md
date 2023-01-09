@@ -8,8 +8,8 @@ This component is a normal TextField without decorations or borders. This compon
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PixelyTextField (
-    valueText: String,
-    placeHolderString: String,
+    stringText: String,
+    stringPlaceHolder: String,
     clearTrailingIcon: Painter,
     descriptionTrailingIcon: String,
     onSearch: (KeyboardActionScope.() -> Unit)?
