@@ -15,4 +15,4 @@ fun PixelyTextField (
     onSearch: (KeyboardActionScope.() -> Unit)?
 )
 ```
-The `valueText` parameter can contain a simple string, or, if needed, can contain a `saveable` of a `mutableStateOf`.
+The `stringText` parameter can contain a simple string, or, if needed, can contain a `saveable` of a `mutableStateOf`.
