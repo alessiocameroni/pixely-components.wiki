@@ -4,7 +4,7 @@ Here you can find each component and their quick documentation.
 
 # Components
 - [[DropDownMenuTitle]]
-- ListItem
+- [[ListItem]]
 - SectionTitle
 - SupportInfoText
 - TextField
