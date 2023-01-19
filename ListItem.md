@@ -33,4 +33,4 @@ This component has been created with the modifier `clickable{}` in mind. This al
 <br>
 
 ## 📱 Example
-![ListItemExample]()
+![ListItemExample](https://raw.githubusercontent.com/alessiocameroni/pixely-components/master/github/Examples/ListItemExample.png)
