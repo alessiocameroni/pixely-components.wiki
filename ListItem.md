@@ -22,7 +22,7 @@ fun PixelyListItem(
 As can be seen in the demo above, this component is fully flexible and allows it to be perfect for different types of uses.
 - This component allows a `leadingUnit` and `trailingUnit` no matter the configuration.
 - When using the Headline text alone, the component height instead of `80.dp`, is `60.dp`, as it doesn't require extra space for text, making the component more compact at the same time. 
-- When using Supporting Text, the string will fill the available width of the component, wrapping text up to 4 lines while adjusting the height of the component.
+- When using Supporting Text, the string will fill the available width of the component, wrapping text to unlimited amounts of lines while adjusting the height of the component.
 - The `trailingUnit` is designed to support a wider range of components as it has a minimum width of `60.dp`: this allows, for example buttons, to be used in this component.
 
 <br>
