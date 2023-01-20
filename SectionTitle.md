@@ -19,5 +19,7 @@ fun PixelySectionTitle(
 ## ⚙️ Information
 - The component automatically fills the screen's width.
 
+<br>
+
 ## 📱 Example
 ![SectionTitleExample](https://raw.githubusercontent.com/alessiocameroni/pixely-components/master/github/Examples/SectionTitleExample.png)
