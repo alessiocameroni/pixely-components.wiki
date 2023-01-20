@@ -1,9 +1,9 @@
-![DropdownMenuTitle](https://github.com/alessiocameroni/pixely-components/blob/master/github/DropdownMenuTitle.png)
+![DropdownMenuTitle](https://raw.githubusercontent.com/alessiocameroni/pixely-components/master/github/Components/DropDownMenuTitle.png)
 
-# Description
+## 📕 Description
 This is a component to compensate the absence of a title in the DropDown Menu components. This serves as a title of a category, or a submenu for DropDown Menus.
 
-## Implementation
+## ⚡ Implementation
 ```Kotlin
 @Composable
 fun PixelyDropdownMenuTitle(
@@ -11,5 +11,5 @@ fun PixelyDropdownMenuTitle(
 )
 ```
 
-## Example
-![DropDownMenuTitleExample](https://github.com/alessiocameroni/pixely-components/blob/master/github/Examples/DropDownMenuTitleExample.png)
+## 📱 Example
+![DropDownMenuTitleExample](https://raw.githubusercontent.com/alessiocameroni/pixely-components/master/github/Examples/DropDownMenuTitleExample.png)
