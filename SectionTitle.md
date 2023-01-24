@@ -1,7 +1,7 @@
 ![SectionTitle](https://raw.githubusercontent.com/alessiocameroni/pixely-components/master/github/Components/SectionTitle.png)
 
 ## 📕 Description
-This components allows you to add a little title in your screen. This is often used in Android's Settings as some sections are addressed through a simple short title.
+This component allows you to add a little title in your screen. This is often used in Android's Settings as some sections are addressed through a simple short title.
 
 <br>
 
