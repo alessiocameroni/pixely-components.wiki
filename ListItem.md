@@ -36,6 +36,7 @@ This component has been designed to be fully flexible, perfect for different use
 - There are two variations of headline text, which can be set through `largeHeadline`. When `true`, the headline text uses the `MaterialTheme.typography.titleLarge` at `20.sp` size. On the other hand, when set to `false`, the style is set to `MaterialTheme.typography.titleMedium` at `14.sp` size.
 - The component allows a `leadingUnit` and a `trailingUnit`. Both can be used at the same time.
   - Both of the Units have a maximum height of `60.dp`, a minimum width of `52.dp` and a maximum width of `110.dp` to avoid any risks of content being too cluttered.
+- As of [https://github.com/alessiocameroni/pixely-components/releases/tag/2.0.0](version 2.0.0) colors can be adjusted by modifiying the defualt tokens.
 
 <br>
 
