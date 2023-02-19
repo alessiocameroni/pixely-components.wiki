@@ -9,7 +9,9 @@ This is a component to compensate the absence of a title in the DropDown Menu co
 ```Kotlin
 @Composable
 fun PixelyDropdownMenuTitle(
-    stringTitle: String
+    modifier: Modifier = Modifier,
+    stringTitle: String,
+    colors: PixelyDropDownMenuTitleColors = PixelyDropDownMenuTitleDefaults.colors()
 )
 ```
 
