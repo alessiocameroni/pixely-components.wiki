@@ -9,10 +9,11 @@ This component allows to write a paragraph, meant to give information about a sp
 ```Kotlin
 @Composable
 fun PixelySupportInfoText(
-    modifier: Modifier,
+    modifier: Modifier = Modifier,
     stringText: String,
     painterInfoIcon: Painter? = null,
-    descriptionInfoIcon: String? = null
+    descriptionInfoIcon: String? = null,
+    colors: PixelySupportInfoTextColors = PixelySupportInfoTextDefaults.colors()
 )
 ```
 
