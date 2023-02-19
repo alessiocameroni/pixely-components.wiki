@@ -1,8 +1,5 @@
 ![ListItem](https://raw.githubusercontent.com/alessiocameroni/pixely-components/master/github/Components/ListItem.gif)
 
-# Note
-This page is a bit deprecated and it will get updated soon!
-
 ## 📕 Description
 This is structurally similar to the [Material3 ListItem component](https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#ListItem(kotlin.Function0,androidx.compose.ui.Modifier,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,androidx.compose.material3.ListItemColors,androidx.compose.ui.unit.Dp,androidx.compose.ui.unit.Dp)). This component layout has been tweaked so that it fits Material You overall style, with more spaced out elements.
 
@@ -12,22 +9,33 @@ This is structurally similar to the [Material3 ListItem component](https://devel
 ```Kotlin
 @Composable
 fun PixelyListItem(
-    modifier: Modifier,
-    stringHeadlineText: String,
-    stringSupportingText: String? = null,
-    leadingUnit: @Composable (() -> Unit?)? = null,
-    trailingUnit: @Composable (() -> Unit?)? = null
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    headlineTextString: String,
+    largeHeadline: Boolean = true,
+    maxHeadlineLines: Int = 1,
+    supportingTextString: String? = null,
+    maxSupportingLines: Int = 0,
+    leadingContent: @Composable (() -> Unit)? = null,
+    trailingContent: @Composable (() -> Unit)? = null,
+    colors: PixelyListItemColors = PixelyListItemDefaults.colors()
 )
 ```
 <br>
 
 ## ⚙️ Information
-As can be seen in the demo above, this component is fully flexible and allows it to be perfect for different types of uses.
-- The component automatically fills the screen's width.
-- This component allows a `leadingUnit` and `trailingUnit` no matter the configuration.
-- When using the Headline text alone, the component height instead of `80.dp`, is `60.dp`, as it doesn't require extra space for text, making the component more compact at the same time. 
-- When using Supporting Text, the string will fill the available width of the component, wrapping text to unlimited amounts of lines while adjusting the height of the component.
-- The `trailingUnit` is designed to support a wider range of components as it has a minimum width of `60.dp`: this allows, for example buttons, to be used in this component.
+This component has been designed to be fully flexible, perfect for different use cases. As of [https://github.com/alessiocameroni/pixely-components/releases/tag/2.0.0](version 2.0.0) the component has been fully rewritten.
+- Depending on the ListItem content, it's height and content arrangement will be adjusted accordingly.
+  - The component height when using the Headline Text alone of `60.dp`. The content arrangement is vertically aligned.
+  - Using the supporting text too (or allowing more than Headline Text lines) the component height is set to `80.dp`. The content arrangement will be top aligned.
+- The root component is a `surface` which can be adjusted through the `modifier` parameter.
+- It supports an enabled and disabled state, set by the `enabled` parameter value.
+- As of [https://github.com/alessiocameroni/pixely-components/releases/tag/2.0.0](version2.0.0) it is now possible to choose the amount of maximum lines allowed to the component's text through their respective `maxHeadlineLines` and `maxSupportingLines` parameters. 
+  - `maxHeadlineLines` default value is set to `1`.
+  - `maxSupportingLines` default value is set to `0`, meaning that the text by default won't hava a maximum amount of lines. Other values different than `0` will be set as maximum amount of lines.
+- There are two variations of headline text, which can be set through `largeHeadline`. When `true`, the headline text uses the `MaterialTheme.typography.titleLarge` at `20.sp` size. On the other hand, when set to `false`, the style is set to `MaterialTheme.typography.titleMedium` at `14.sp` size.
+- The component allows a `leadingUnit` and a `trailingUnit`. Both can be used at the same time.
+  - Both of the Units have a maximum height of `60.dp`, a minimum width of `52.dp` and a maximum width of `110.dp` to avoid any risks of content being too cluttered.
 
 <br>
 
