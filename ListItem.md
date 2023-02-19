@@ -1,7 +1,7 @@
 ![ListItem](https://raw.githubusercontent.com/alessiocameroni/pixely-components/master/github/Components/ListItem.gif)
 
 ## 📕 Description
-This is structurally similar to the [Material3 ListItem component](https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#ListItem(kotlin.Function0,androidx.compose.ui.Modifier,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,androidx.compose.material3.ListItemColors,androidx.compose.ui.unit.Dp,androidx.compose.ui.unit.Dp)). This component layout has been tweaked so that it fits Material You overall style, with more spaced out elements.
+This is structurally similar to the [Material3 ListItem component](https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#ListItem(kotlin.Function0,androidx.compose.ui.Modifier,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,androidx.compose.material3.ListItemColors,androidx.compose.ui.unit.Dp,androidx.compose.ui.unit.Dp)). This component layout has been carefully tweaked to be stylish, flexible and more in-line with Material3 spacing, color and sizes.
 
 <br>
 
