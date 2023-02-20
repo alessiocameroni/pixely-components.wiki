@@ -30,4 +30,5 @@ These components paired togheter allow to build a segmented list, where the colu
 
 ## 📱 Example
 **Note**: the example above and below both use `SegmentedColumn` and `SegmentedRow` with inside `ListItem`. The row is indeed a row, and can have any components you like inside the row's content.
+
 ![SegmentedRowAndColumnExample](https://raw.githubusercontent.com/alessiocameroni/pixely-components/master/github/Examples/SegmentedRowAndColumnExample.png)
