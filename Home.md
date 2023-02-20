@@ -13,6 +13,6 @@ Here you can find each component and their quick documentation.
 - [[DropDownMenuTitle]]
 - [[ListItem]]
 - [[SectionTitle]]
+- [[SegmentedColumn and SegmentedRow]]
 - [[SupportInfoText]]
 - [[TextField]]
-- [[SegmentedColumn and SegmentedRow]]
