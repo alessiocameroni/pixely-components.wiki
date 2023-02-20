@@ -15,3 +15,4 @@ Here you can find each component and their quick documentation.
 - [[SectionTitle]]
 - [[SupportInfoText]]
 - [[TextField]]
+- [[SegmentedColumn & SegmentedRow]]
