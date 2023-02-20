@@ -13,7 +13,7 @@ These components paired togheter allow to build a segmented list, where the colu
 >    modifier: Modifier = Modifier,
 >    colors: PixelySegmentedColumnColors = PixelySegmentedColumnDefaults.colors(),
 >    content: @Composable ColumnScope.() -> Unit,
->) {
+>)
 >```
 
 >**Row implementation**
@@ -23,7 +23,7 @@ These components paired togheter allow to build a segmented list, where the colu
 >    modifier: Modifier = Modifier,
 >    colors: PixelySegmentedRowColors = PixelySegmentedRowDefaults.colors(),
 >    content: @Composable RowScope.() -> Unit
->) {
+>)
 >```
 
 <br>
