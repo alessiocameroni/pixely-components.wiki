@@ -25,3 +25,8 @@ These components paired togheter allow to build a segmented list, where the colu
 >    content: @Composable RowScope.() -> Unit
 >) {
 >```
+
+<br>
+
+## 📱 Example
+![SegmentedRowAndColumnExample](https://raw.githubusercontent.com/alessiocameroni/pixely-components/master/github/Examples/SegmentedRowAndColumnExample.png)
