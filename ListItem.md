@@ -32,7 +32,7 @@ This component has been designed to be fully flexible, perfect for different use
 - It supports an enabled and disabled state, set by the `enabled` parameter value.
 - As of [release 2.0.0](https://github.com/alessiocameroni/pixely-components/releases/tag/2.0.0) it is now possible to choose the amount of maximum lines allowed to the component's text through their respective `maxHeadlineLines` and `maxSupportingLines` parameters. 
   - `maxHeadlineLines` default value is set to `1`.
-  - `maxSupportingLines` default value is set to `0`, meaning that the text by default won't hava a maximum amount of lines. Other values different than `0` will be set as maximum amount of lines.
+  - `maxSupportingLines` default value is set to `0`, meaning that the text by default won't have a maximum amount of lines. Other values different than `0` will be set as maximum amount of lines.
 - There are two variations of headline text, which can be set through `largeHeadline`. When `true`, the headline text uses the `MaterialTheme.typography.titleLarge` at `20.sp` size. On the other hand, when set to `false`, the style is set to `MaterialTheme.typography.titleMedium` at `14.sp` size.
 - The component allows a `leadingUnit` and a `trailingUnit`. Both can be used at the same time.
   - Both of the Units have a maximum height of `60.dp`, a minimum width of `52.dp` and a maximum width of `110.dp` to avoid any risks of content being too cluttered.
